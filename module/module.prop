@@ -1,0 +1,6 @@
+id=hyperos_aosp_packageinstaller
+name=HyperOS to AOSP Package Installer
+version=v1.0.0
+versionCode=100
+author=Antigravity
+description=Systemlessly hides HyperOS Package Installer (com.miui.packageinstaller) so the ROM's built-in Android Package Installer (com.android.packageinstaller) is used instead.
